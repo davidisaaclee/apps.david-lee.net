@@ -63,8 +63,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .policy .date { margin: 8px 0 28px; color: #6e6e73; }
 
 .home main { max-width: 640px; margin: 0 auto; padding: 72px 24px; text-align: center; }
-.home h1 { margin: 0; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; }
-.home ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin: 48px 0 0; padding: 0; list-style: none; }
+.home ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin: 0; padding: 0; list-style: none; }
 .home li a { display: block; width: 120px; color: inherit; font-weight: 600; text-decoration: none; }
 .home li .icon { margin: 0 auto 12px; }
 
