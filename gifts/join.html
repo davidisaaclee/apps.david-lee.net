@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join my room in Gifts</title>
+<meta name="description" content="Make collages and send them to your friends’ Home Screens.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#4b1815">
+<meta property="og:title" content="Join my room in Gifts">
+<meta property="og:description" content="Make collages and send them to your friends’ Home Screens.">
+<meta property="og:image" content="https://apps.david-lee.net/gifts/icon.jpg">
+<link rel="icon" href="/gifts/icon.jpg">
+<link rel="apple-touch-icon" href="/gifts/icon.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="app" style="--bg: #4b1815; --fg: #ffffff">
+<main>
+<img class="icon" src="/gifts/icon.jpg" width="180" height="180" alt="">
+<h1>You’re invited</h1>
+<p class="subtitle">Get Gifts on your iPhone, then come back here to join the room.</p>
+<a class="testflight" href="https://testflight.apple.com/join/cKsffKPm">1. Get Gifts on TestFlight</a>
+<a class="testflight" id="join" hidden>2. Join the Room</a>
+</main>
+<footer><a href="/gifts/">About Gifts</a></footer>
+<script>
+// The invite is the part after the "#", which never reaches the server. This is its iCloud link, which opens Gifts.
+const token = location.hash.slice(1);
+if (/^[A-Za-z0-9_-]{8,}$/.test(token)) {
+  const join = document.getElementById("join");
+  join.href = "https://www.icloud.com/share/" + token;
+  join.hidden = false;
+}
+</script>
+</body>
+</html>

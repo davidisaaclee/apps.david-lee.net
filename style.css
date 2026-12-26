@@ -46,6 +46,7 @@ body {
   text-decoration: none;
 }
 
+.testflight + .testflight { margin-top: 14px; }
 .testflight:hover { background: #eaf3ff; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 

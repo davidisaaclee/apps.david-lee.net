@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CYFNA3TCF9.net.david-lee.david-llm.dev.gifts"],
+        "components": [{ "/": "/gifts/join", "?": { "dev": "1" } }]
+      },
+      {
+        "appIDs": ["CYFNA3TCF9.net.david-lee.david-llm.gifts"],
+        "components": [
+          { "/": "/gifts/join", "?": { "dev": "1" }, "exclude": true },
+          { "/": "/gifts/join" }
+        ]
+      }
+    ]
+  }
+}
